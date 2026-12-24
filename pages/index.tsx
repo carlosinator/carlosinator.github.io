@@ -3,9 +3,8 @@ import Layout, { ExternalLink } from '../components/Layout'
 export default function Home() {
   return (
     <Layout title="carlos" centered>
-      <h1 className="mb-4">Hello,</h1>
       <p className="mb-6">
-        I am Carlos. I think about building AI models for <em>curing all disease</em>™ and where I can
+        Hi, I&apos;m Carlos! I think about building AI models for <em>curing all disease</em>™ and where I can
         find more food. I live in San Francisco and work as a researcher at{' '}
         <ExternalLink href="https://www.chaidiscovery.com">Chai Discovery</ExternalLink>.
       </p>
@@ -22,7 +21,7 @@ export default function Home() {
         <ExternalLink href="https://scholar.google.com/citations?user=5lyYqIsAAAAJ">scholar</ExternalLink>
         <ExternalLink href="https://www.admonymous.co/carlosinator">feedback</ExternalLink>
       </div>
-      <p className="mt-12">previously:</p>
+      <p className="mt-12">previously</p>
       <ul className="list-['>__'] pl-4">
         <li>worked on generative models for biology at <ExternalLink href="https://research.ligo.bio/posts/building-artios/">ligo</ExternalLink></li>
         <li>wrote some ML papers (<ExternalLink href="https://arxiv.org/abs/2507.00899">1</ExternalLink>, <ExternalLink href="https://arxiv.org/abs/2406.15852">2</ExternalLink>)</li>
