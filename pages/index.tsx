@@ -19,6 +19,7 @@ export default function Home() {
         <ExternalLink href="https://x.com/carlos_vonessen">x</ExternalLink>
         <a href="mailto:hello@c4rlos.me">email</a>
         <ExternalLink href="https://www.linkedin.com/in/carlos-vonessen-8265571bb/">cv</ExternalLink>
+        <ExternalLink href="https://scholar.google.com/citations?user=5lyYqIsAAAAJ">scholar</ExternalLink>
         <ExternalLink href="https://www.admonymous.co/carlosinator">feedback</ExternalLink>
       </div>
     </Layout>
